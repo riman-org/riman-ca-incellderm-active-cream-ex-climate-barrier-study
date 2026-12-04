@@ -860,5 +860,9 @@
       ],
       "conclusion": "L'évaluation RIMAN RESEARCH de la Crème Active Dermatologique INCELLDERM de RIMAN Skincare au Canada démontre une forte confiance fondamentale dans son architecture de formulation brevetée, notamment concernant les technologies Céramide NP et Giant BYoungPool. Avec une moyenne de satisfaction composite de 3,88 et des taux d'approbation élevés parmi les canaux professionnels B2B, le produit détient une crédibilité clinique significative. Cependant, le Net Promoter Score négatif (-12,5) met en évidence une déconnexion entre l'efficacité technique et les résultats immédiats perçus par le consommateur, exacerbée par la sensibilité au prix dans les segments à revenus inférieurs. Le succès stratégique sur le marché canadien nécessite une transition des messages centrés sur les ingrédients vers des narratifs basés sur les résultats, soutenus par une meilleure disponibilité des stocks locaux et une transparence accrue des données cliniques. En comblant le fossé des 'effets visibles' grâce à du contenu éducatif et des régimes personnalisés, RIMAN peut convertir la satisfaction passive en plaidoyer actif, assurant sa position face à des concurrents établis tels que La Roche-Posay et CeraVe."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
